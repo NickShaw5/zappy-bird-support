@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zappy Bird - Support</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #1E293B 0%, #0F172A 100%);
+            color: #FFFFFF;
+            line-height: 1.6;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        h1 {
+            font-size: 3rem;
+            color: #60A5FA;
+            margin-bottom: 10px;
+            text-shadow: 0 2px 10px rgba(96, 165, 250, 0.3);
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: #F3F4F6;
+            opacity: 0.9;
+        }
+        
+        .section {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .section h2 {
+            color: #60A5FA;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid rgba(96, 165, 250, 0.3);
+        }
+        
+        .section p {
+            margin-bottom: 15px;
+            color: #E5E7EB;
+        }
+        
+        .contact-info {
+            background: rgba(96, 165, 250, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #60A5FA;
+        }
+        
+        .contact-info a {
+            color: #60A5FA;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+        
+        .faq-item {
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .faq-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        
+        .faq-question {
+            font-weight: 600;
+            color: #60A5FA;
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+        }
+        
+        .faq-answer {
+            color: #D1D5DB;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #9CA3AF;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⚡ Zappy Bird</h1>
+            <p class="subtitle">Support & Help Center</p>
+        </header>
+        
+        <div class="section">
+            <h2>About</h2>
+            <p>
+                Zappy Bird is an exciting arcade game where you navigate through stormy skies, 
+                avoiding antenna towers while trying to achieve the highest score possible. 
+                Can you survive the storm?
+            </p>
+        </div>
+        
+        <div class="section">
+            <h2>Contact Support</h2>
+            <div class="contact-info">
+                <p><strong>Email:</strong> <a href="mailto:nick@shawfamily.us">nick@shawfamily.us</a></p>
+                <p>For support inquiries, bug reports, or feature requests, please contact us via email.</p>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>Frequently Asked Questions</h2>
+            
+            <div class="faq-item">
+                <div class="faq-question">How do I play Zappy Bird?</div>
+                <div class="faq-answer">
+                    Tap or click the screen to make your bird jump upward. Navigate through the gaps 
+                    between antenna towers to score points. Avoid hitting the towers or going off-screen!
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">How is my score calculated?</div>
+                <div class="faq-answer">
+                    You earn 1 point for each antenna tower you successfully pass through. 
+                    Your high score is automatically saved and displayed on the home screen.
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">The game crashed or isn't working properly</div>
+                <div class="faq-answer">
+                    Please try closing and restarting the app. If the issue persists, contact us 
+                    at <a href="mailto:nick@shawfamily.us" style="color: #60A5FA;">nick@shawfamily.us</a> 
+                    with details about the problem.
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">How do I reset my high score?</div>
+                <div class="faq-answer">
+                    Currently, high scores are automatically saved. To reset, you would need to 
+                    uninstall and reinstall the app. We're working on adding a reset option in a future update.
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">Is Zappy Bird free to play?</div>
+                <div class="faq-answer">
+                    Yes! Zappy Bird is completely free to play with no in-app purchases or ads.
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>Privacy</h2>
+            <p>
+                Zappy Bird respects your privacy. We do not collect any personal information. 
+                High scores are stored locally on your device only.
+            </p>
+        </div>
+        
+        <footer>
+            <p>&copy; 2025 Zappy Bird. All rights reserved.</p>
+            <p style="margin-top: 10px;">Version 1.0.0</p>
+        </footer>
+    </div>
+</body>
+</html>
